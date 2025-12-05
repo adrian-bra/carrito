@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+    <center>
+        <div class="barra-horizontal">
+            <h1></h1>
+            <div>
+                <a class=boton href="index.html">INICIO</a>
+                <a class=boton href="pagina1.html">TENIS</a>
+                <a class=boton href="pagina2.html">NAIKE Y JORDAN</a>
+            </div>
+
+        </div>
+        <center>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="TENIS.1.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">NAIKE</div>
+                            <div class="card-description">
+                                $2500
+                                NAKE COLOR NEGROS CON CAFE
+
+                                <button class="boton" onclick="agregarAlCarrito('NAIKE ')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="jordan1.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">jordan 1</div>
+                            <div class="card-description">
+                                <br>$3500
+                                <br>jordan 1 de gamusa
+                                <button class="boton" onclick="agregarAlCarrito('jordan 1')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="jordan y dior.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">JORDAN Y DIOR </div>
+                            <div class="card-description">
+                                <br>$5000
+                                <br>jordan 1 colavora con dior y sacan este estilo
+                                <button class="boton" onclick="agregarAlCarrito('JORDAN Y DIOR')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="NIKE.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">Naike </div>
+                            <div class="card-description">
+                                <br>$3500
+                                <br>tenis NAIKE estilo jordan azul con blanco
+                                <button class="boton" onclick="agregarAlCarrito('NAIKE')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="jordan panda.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">JORDAN PANDA</div>
+                            <div class="card-description">
+                                <br>$4000
+                                <br>JORDAN COLOR PANDA UN ESTILO DONDE EL NEGRO Y EL BLANCO
+                                DONDE NOSE COMBINAD
+                                <button class="boton" onclick="agregarAlCarrito('JORDAN PANDA')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contenido">
+                <div class="carrito">
+                    <br>
+                    <br>
+                    <div class="card">
+                        <img src="NAKE.jpg" width="100px" height="100px">
+                        <div class="card-content">
+                            <div class="card-title">NAIKE</div>
+                            <div class="card-description">
+                                <br>$2500
+                                <br>NAIKE BLANCOS CON VERDE
+                                <button class="boton" onclick="agregarAlCarrito('NAIKE')">Agregar al
+                                    carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <main>
+                <div class="carrito">
+                    <h2>Carrito</h2>
+                    <div class="contador">Productos en el carrito: <span id="cantidad">0</span></div>
+                    <ul id="listaCarrito"></ul>
+                </div>
+                <script>
+                    let cantidad = 0;
+                    const listaCarrito = document.getElementById("listaCarrito");
+                    const cantidadSpan = document.getElementById("cantidad");
+
+                    function agregarAlCarrito(producto) {
+                        cantidad++;
+                        cantidadSpan.textContent = cantidad;
+
+                        const li = document.createElement("li");
+                        li.textContent = producto;
+                        listaCarrito.appendChild(li);
+                    }
+                </script>
+            </main>
